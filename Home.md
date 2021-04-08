@@ -1,0 +1,1 @@
+This project comprises the application logic of a gesture based messenger in an ad hoc environment. It is also an example how to build ASAP applications and Shark Components by following our [_n_ step program](https://github.com/SharedKnowledge/ASAPJava/wiki/StepsToYourASAPApp).
